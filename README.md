@@ -1,10 +1,10 @@
 # VaultGuard
 CISC 6660 Applied Cryptography: Password Manager Project
 
-**Course:** CISC 6660 Applied Cryptography, Fordham University  
-**Instructor:** Dr. Mohamed Rahouti  
-**Team Members:** Shamia Shanaha ([@ShamiaShanaha](https://github.com/ShamiaShanaha)) and Rayed Jawad ([@R4Y3D](https://github.com/R4Y3D))  
-**Research Paper:** [View / Download PDF](docs/Shamia_Rayed_Final_Project_Report.pdf) · [Embedded Pages](#8-research-paper-pdf)  
+**Course:** CISC 6660 Applied Cryptography, Fordham University
+**Instructor:** Dr. Mohamed Rahouti
+**Team Members:** Shamia Shanaha ([@ShamiaShanaha](https://github.com/ShamiaShanaha)) and Rayed Jawad ([@R4Y3D](https://github.com/R4Y3D))
+**Research Paper:** [View / Download PDF](docs/Shamia_Rayed_Final_Project_Report.pdf) · [Embedded Pages](#8-research-paper-pdf)
 
 ---
 
@@ -102,6 +102,9 @@ The decrypted payload contains a structured list of credentials:
 │   ├── salt_demo.py           # Derived key isolation across independent salts
 │   ├── brute_force.py         # Bounded wordlist experiment reporting guesses/sec
 │   └── benchmark.py           # KDF and AES-GCM latency measurements
+├── docs/                      # Final IEEE report PDF and rendered pages
+│   ├── Shamia_Rayed_Final_Project_Report.pdf
+│   └── paper/                 # Rendered report page PNGs for README preview
 └── tests/                     # Automated test suite
     ├── __init__.py
     ├── test_crypto.py         # Core cryptographic primitive tests
@@ -132,9 +135,9 @@ Per professor feedback, evaluation focuses on controlled cryptographic proofs us
   * `web/` (clickable local web UI for create, unlock, search, add, copy with 15s auto-clear, delete, re-key, and raw vault inspection).
 * **Week 3 (Nov 28 to Dec 05): Demonstrations and Benchmarking** (Completed)
   * Interactive web demos and standalone scripts in `demos/`, plus integration tests in `tests/`.
-* **Week 4 (Dec 05 to Dec 12): Final Paper and Presentation** (In Progress)
-  * IEEE single-column report (10 to 20 pages, at least 5 cited references).
-  * 15-minute live presentation and demonstration on Saturday, Dec 12.
+* **Week 4 (Dec 05 to Dec 12): Final Paper and Presentation** (Completed)
+  * IEEE two-column implementation report (12 pages, 9 cited references).
+  * 15-minute live presentation and demonstration.
 
 ---
 
@@ -147,8 +150,8 @@ Per professor feedback, evaluation focuses on controlled cryptographic proofs us
 ### Installation
 
 ```bash
-git clone https://github.com/R4Y3D/cisc6660-password-manager.git
-cd cisc6660-password-manager
+git clone https://github.com/R4Y3D/vaultguard.git
+cd vaultguard
 
 python -m venv .venv
 # Windows:
@@ -185,7 +188,7 @@ python -m demos.benchmark
 
 ## 8. Research Paper (PDF)
 
-**Paper:** *VaultGuard: A Practical Local Password Manager Using Authenticated Encryption and Password-Based Key Derivation*  
+**Paper:** *VaultGuard: A Practical Local Password Manager Using Authenticated Encryption and Password-Based Key Derivation*
 **Full PDF:** [docs/Shamia_Rayed_Final_Project_Report.pdf](docs/Shamia_Rayed_Final_Project_Report.pdf)
 
 <details open>
