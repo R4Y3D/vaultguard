@@ -1,5 +1,5 @@
 # VaultGuard
-## CISC 6660 Applied Cryptography: Password Manager Project
+CISC 6660 Applied Cryptography: Password Manager Project
 
 **Course:** CISC 6660 Applied Cryptography, Fordham University  
 **Instructor:** Dr. Mohamed Rahouti  
